@@ -11,8 +11,8 @@ Pod::Spec.new do |s|
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Chip Weinberger' => 'weinberger.c@gmail.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
-  s.public_header_files = 'Classes/**/*.h'
+  s.source_files = 'flutter_blue_plus/Sources/flutter_blue_plus/**/*.{h,m}'
+  s.public_header_files = 'flutter_blue_plus/Sources/flutter_blue_plus/include/**/*.h'
   s.dependency 'Flutter'
   s.platform = :ios, '9.0'
   s.framework = 'CoreBluetooth'
